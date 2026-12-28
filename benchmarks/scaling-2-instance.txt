@@ -1,0 +1,442 @@
+Detected instances: [ 'backend-1', 'backend-2' ]
+
+Benchmarking 2 backend instances
+
+--- REDIRECT | Concurrency 50 ---
+
+Run 1/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 2021.87,
+  avg: 24.69,
+  p50: 20.98,
+  p95: 49.53,
+  p99: 60.12,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-1 │ 5000   │
+│ backend-2 │ 5000   │
+└───────────┴────────┘
+
+Run 2/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 3042.04,
+  avg: 16.38,
+  p50: 13.55,
+  p95: 31.36,
+  p99: 42.81,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5000   │
+│ backend-1 │ 5000   │
+└───────────┴────────┘
+
+Run 3/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 2432.99,
+  avg: 20.51,
+  p50: 16.35,
+  p95: 46.62,
+  p99: 68.96,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-1 │ 5001   │
+│ backend-2 │ 4999   │
+└───────────┴────────┘
+
+--- REDIRECT | Concurrency 100 ---
+
+Run 1/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 3094.91,
+  avg: 32.15,
+  p50: 30.2,
+  p95: 49.94,
+  p99: 74.66,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-1 │ 5000   │
+│ backend-2 │ 5000   │
+└───────────┴────────┘
+
+Run 2/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 3170.35,
+  avg: 31.45,
+  p50: 30.33,
+  p95: 50.85,
+  p99: 66.82,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 4999   │
+│ backend-1 │ 5001   │
+└───────────┴────────┘
+
+Run 3/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 3305.64,
+  avg: 30.07,
+  p50: 29.23,
+  p95: 46.55,
+  p99: 68.52,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5001   │
+│ backend-1 │ 4999   │
+└───────────┴────────┘
+
+--- REDIRECT | Concurrency 200 ---
+
+Run 1/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 3134.28,
+  avg: 63.41,
+  p50: 56.86,
+  p95: 102.48,
+  p99: 140.78,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-1 │ 5001   │
+│ backend-2 │ 4999   │
+└───────────┴────────┘
+
+Run 2/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 3195.92,
+  avg: 62.09,
+  p50: 56.74,
+  p95: 86.59,
+  p99: 125.56,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5001   │
+│ backend-1 │ 4999   │
+└───────────┴────────┘
+
+Run 3/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 3095.54,
+  avg: 64.07,
+  p50: 57.99,
+  p95: 88.83,
+  p99: 96.86,
+  cacheHits: 10000,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-1 │ 4998   │
+│ backend-2 │ 5002   │
+└───────────┴────────┘
+
+--- CREATION | Concurrency 50 ---
+
+Run 1/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1435.89,
+  avg: 34.78,
+  p50: 32.07,
+  p95: 58.55,
+  p99: 75.87,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5000   │
+│ backend-1 │ 5000   │
+└───────────┴────────┘
+
+Run 2/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1408.68,
+  avg: 35.43,
+  p50: 32.78,
+  p95: 58.48,
+  p99: 82.34,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5000   │
+│ backend-1 │ 5000   │
+└───────────┴────────┘
+
+Run 3/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1521.9,
+  avg: 32.78,
+  p50: 31.13,
+  p95: 48.73,
+  p99: 59.78,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5001   │
+│ backend-1 │ 4999   │
+└───────────┴────────┘
+
+--- CREATION | Concurrency 100 ---
+
+Run 1/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1521.03,
+  avg: 65.51,
+  p50: 60.88,
+  p95: 92.39,
+  p99: 137.46,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5000   │
+│ backend-1 │ 5000   │
+└───────────┴────────┘
+
+Run 2/3
+{
+  requests: 10000,
+  successful: 9999,
+  failed: 1,
+  throughput: 1537.09,
+  avg: 64.89,
+  p50: 60.7,
+  p95: 94.46,
+  p99: 115.53,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: { 'HTTP 502': 1 }
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-1 │ 5000   │
+│ backend-2 │ 4999   │
+│ unknown   │ 1      │
+└───────────┴────────┘
+
+Run 3/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1509.95,
+  avg: 66.03,
+  p50: 61.1,
+  p95: 95.78,
+  p99: 132.99,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5000   │
+│ backend-1 │ 5000   │
+└───────────┴────────┘
+
+--- CREATION | Concurrency 200 ---
+
+Run 1/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1516.98,
+  avg: 131.11,
+  p50: 121.42,
+  p95: 183.66,
+  p99: 246.52,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-1 │ 5003   │
+│ backend-2 │ 4997   │
+└───────────┴────────┘
+
+Run 2/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1303.1,
+  avg: 152.97,
+  p50: 135.69,
+  p95: 239.24,
+  p99: 406.39,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5000   │
+│ backend-1 │ 5000   │
+└───────────┴────────┘
+
+Run 3/3
+{
+  requests: 10000,
+  successful: 10000,
+  failed: 0,
+  throughput: 1559.92,
+  avg: 127.56,
+  p50: 120.91,
+  p95: 168.93,
+  p99: 244.88,
+  cacheHits: 0,
+  dbReads: 0,
+  duplicates: 0,
+  distribution: undefined,
+  errors: {}
+}
+┌───────────┬────────┐
+│ (index)   │ Values │
+├───────────┼────────┤
+│ backend-2 │ 5001   │
+│ backend-1 │ 4999   │
+└───────────┴────────┘
+
+===== FINAL BENCHMARK SUMMARY =====
+┌─────────┬───────────┬────────────┬─────────────┬───────────┬───────────┬───────────┬───────────┬───────────┬──────────┬───────────┐
+│ (index) │ instances │ mode       │ concurrency │ medianRPS │ medianAvg │ medianP50 │ medianP95 │ medianP99 │ failures │ validRuns │
+├─────────┼───────────┼────────────┼─────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼──────────┼───────────┤
+│ 0       │ 2         │ 'redirect' │ 50          │ 2432.99   │ 20.51     │ 16.35     │ 46.62     │ 60.12     │ 0        │ 3         │
+│ 1       │ 2         │ 'redirect' │ 100         │ 3170.35   │ 31.45     │ 30.2      │ 49.94     │ 68.52     │ 0        │ 3         │
+│ 2       │ 2         │ 'redirect' │ 200         │ 3134.28   │ 63.41     │ 56.86     │ 88.83     │ 125.56    │ 0        │ 3         │
+│ 3       │ 2         │ 'creation' │ 50          │ 1435.89   │ 34.78     │ 32.07     │ 58.48     │ 75.87     │ 0        │ 3         │
+│ 4       │ 2         │ 'creation' │ 100         │ 1509.95   │ 65.51     │ 60.88     │ 92.39     │ 132.99    │ 1        │ 2         │
+│ 5       │ 2         │ 'creation' │ 200         │ 1516.98   │ 131.11    │ 121.42    │ 183.66    │ 246.52    │ 0        │ 3         │
+└─────────┴───────────┴────────────┴─────────────┴───────────┴───────────┴───────────┴───────────┴───────────┴──────────┴───────────┘

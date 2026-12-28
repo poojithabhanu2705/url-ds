@@ -1,0 +1,270 @@
+Detected instances: [ 'backend-3', 'backend-4', 'backend-1', 'backend-2' ]
+
+Replication benchmark: replica
+
+Concurrency 50: warming up
+
+Run 1
+{
+  "concurrency": 50,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1113.821357521902,
+  "readAvg": 44.41940679399995,
+  "readP50": 43.96434500000032,
+  "readP95": 69.48224300000038,
+  "readP99": 120.837939,
+  "writeAvg": 48.297923543000074,
+  "writeP50": 47.310741999999664,
+  "writeP95": 73.9824150000004,
+  "writeP99": 129.67189999999982,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-1": 2500,
+    "backend-4": 2501,
+    "backend-3": 2500,
+    "backend-2": 2499
+  },
+  "errors": {}
+}
+
+Run 2
+{
+  "concurrency": 50,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1336.1016936436026,
+  "readAvg": 36.98816301311131,
+  "readP50": 32.31216800000038,
+  "readP95": 65.36923099999876,
+  "readP99": 79.96662800000195,
+  "writeAvg": 40.87834757599999,
+  "writeP50": 35.885089999999764,
+  "writeP95": 69.72447199999988,
+  "writeP99": 90.6156719999999,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-3": 2501,
+    "backend-4": 2499,
+    "backend-2": 2501,
+    "backend-1": 2499
+  },
+  "errors": {}
+}
+
+Run 3
+{
+  "concurrency": 50,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1726.6898056004748,
+  "readAvg": 28.533085011777768,
+  "readP50": 25.515841000000364,
+  "readP95": 46.29401400000279,
+  "readP99": 58.61017499999798,
+  "writeAvg": 32.23857641000001,
+  "writeP50": 29.258625000002212,
+  "writeP95": 51.010214000001724,
+  "writeP99": 64.20910300000105,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-4": 2500,
+    "backend-2": 2501,
+    "backend-1": 2501,
+    "backend-3": 2498
+  },
+  "errors": {}
+}
+
+Concurrency 100: warming up
+
+Run 1
+{
+  "concurrency": 100,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1728.4822034360927,
+  "readAvg": 57.315445083333096,
+  "readP50": 53.05136399999901,
+  "readP95": 87.70774199999869,
+  "readP99": 117.06167700000151,
+  "writeAvg": 61.096433767000015,
+  "writeP50": 56.48385899999994,
+  "writeP95": 95.09755699999369,
+  "writeP99": 120.11141399999906,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-4": 2501,
+    "backend-3": 2500,
+    "backend-2": 2500,
+    "backend-1": 2499
+  },
+  "errors": {}
+}
+
+Run 2
+{
+  "concurrency": 100,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1776.035182574971,
+  "readAvg": 55.732880881110844,
+  "readP50": 51.2061160000012,
+  "readP95": 93.3858240000045,
+  "readP99": 113.99743600000511,
+  "writeAvg": 59.87809380300013,
+  "writeP50": 54.73506500000076,
+  "writeP95": 98.70599800000491,
+  "writeP99": 125.67295000000013,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-3": 2500,
+    "backend-4": 2500,
+    "backend-1": 2500,
+    "backend-2": 2500
+  },
+  "errors": {}
+}
+
+Run 3
+{
+  "concurrency": 100,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1757.1064129309723,
+  "readAvg": 56.26355885044428,
+  "readP50": 52.790350000002945,
+  "readP95": 87.49314299999969,
+  "readP99": 96.13601400000334,
+  "writeAvg": 60.77887490899998,
+  "writeP50": 56.80597399999533,
+  "writeP95": 93.44894699999713,
+  "writeP99": 109.11873900000501,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-2": 2499,
+    "backend-1": 2501,
+    "backend-4": 2501,
+    "backend-3": 2499
+  },
+  "errors": {}
+}
+
+Concurrency 200: warming up
+
+Run 1
+{
+  "concurrency": 200,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1394.6766262335775,
+  "readAvg": 142.51888508611086,
+  "readP50": 132.65299599999707,
+  "readP95": 234.11109399999987,
+  "readP99": 260.78666599999997,
+  "writeAvg": 146.90901617700013,
+  "writeP50": 136.07416499999817,
+  "writeP95": 238.31435500000225,
+  "writeP99": 264.0686199999982,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-2": 2500,
+    "backend-4": 2500,
+    "backend-1": 2500,
+    "backend-3": 2500
+  },
+  "errors": {}
+}
+
+Run 2
+{
+  "concurrency": 200,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1419.262941562403,
+  "readAvg": 139.74705146833276,
+  "readP50": 123.81693699999596,
+  "readP95": 239.1783260000011,
+  "readP99": 335.80154900000343,
+  "writeAvg": 146.20680439199978,
+  "writeP50": 128.81008600000496,
+  "writeP95": 262.3623330000046,
+  "writeP99": 349.2213500000071,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-4": 2500,
+    "backend-1": 2499,
+    "backend-3": 2500,
+    "backend-2": 2501
+  },
+  "errors": {}
+}
+
+Run 3
+{
+  "concurrency": 200,
+  "successful": 10000,
+  "failed": 0,
+  "throughput": 1729.45968931367,
+  "readAvg": 113.9113436218884,
+  "readP50": 104.34647000000405,
+  "readP95": 167.96669900001143,
+  "readP99": 242.0236259999947,
+  "writeAvg": 120.08640033499998,
+  "writeP50": 107.58581400000548,
+  "writeP95": 172.7486910000007,
+  "writeP99": 342.5737029999873,
+  "primaryReads": 0,
+  "replicaReads": 9000,
+  "fallbacks": 0,
+  "routingErrors": 0,
+  "duplicateCodes": 0,
+  "instances": {
+    "backend-4": 2502,
+    "backend-2": 2497,
+    "backend-1": 2500,
+    "backend-3": 2501
+  },
+  "errors": {}
+}
+
+--- REPLICA SUMMARY ---
+┌─────────┬─────────────┬─────────┬─────────┬─────────┬─────────┬─────────┬──────────┬──────────┬──────────┬──────────┬──────────────┬──────────────┬───────────┬──────────┬───────────────┬────────────┬───────────┐
+│ (index) │ concurrency │ RPS     │ readAvg │ readP50 │ readP95 │ readP99 │ writeAvg │ writeP50 │ writeP95 │ writeP99 │ primaryReads │ replicaReads │ fallbacks │ failures │ routingErrors │ duplicates │ validRuns │
+├─────────┼─────────────┼─────────┼─────────┼─────────┼─────────┼─────────┼──────────┼──────────┼──────────┼──────────┼──────────────┼──────────────┼───────────┼──────────┼───────────────┼────────────┼───────────┤
+│ 0       │ 50          │ 1336.1  │ 36.99   │ 32.31   │ 65.37   │ 79.97   │ 40.88    │ 35.89    │ 69.72    │ 90.62    │ 0            │ 27000        │ 0         │ 0        │ 0             │ 0          │ 3         │
+│ 1       │ 100         │ 1757.11 │ 56.26   │ 52.79   │ 87.71   │ 114     │ 60.78    │ 56.48    │ 95.1     │ 120.11   │ 0            │ 27000        │ 0         │ 0        │ 0             │ 0          │ 3         │
+│ 2       │ 200         │ 1419.26 │ 139.75  │ 123.82  │ 234.11  │ 260.79  │ 146.21   │ 128.81   │ 238.31   │ 342.57   │ 0            │ 27000        │ 0         │ 0        │ 0             │ 0          │ 3         │
+└─────────┴─────────────┴─────────┴─────────┴─────────┴─────────┴─────────┴──────────┴──────────┴──────────┴──────────┴──────────────┴──────────────┴───────────┴──────────┴───────────────┴────────────┴───────────┘
