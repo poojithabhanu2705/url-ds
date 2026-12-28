@@ -1,4 +1,4 @@
-# Distributed URL Shortener
+# url-shortener
 
 A backend-only URL shortening system implementing distributed ID generation, multi-instance load balancing, Redis caching, distributed request coalescing, PostgreSQL streaming replication, and hash-based database sharding.
 
